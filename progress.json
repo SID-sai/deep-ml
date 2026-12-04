@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T17:19:06.958Z",
+  "generated_at": "2026-12-04T12:29:11.721Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -429,6 +429,19 @@
       "last_pushed_at": "2026-11-27T17:19:05.524Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:1334": {
+      "kind": "problem",
+      "id": "1334",
+      "title": "Sycophancy Rate from Paired Belief Prompts",
+      "difficulty": "easy",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/1334",
+      "path": "problems/1334-sycophancy-rate-from-paired-belief-prompts",
+      "first_solved_at": "2026-12-04T12:29:09.746Z",
+      "last_pushed_at": "2026-12-04T12:29:09.746Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }

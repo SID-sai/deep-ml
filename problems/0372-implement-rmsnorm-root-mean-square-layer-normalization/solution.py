@@ -1,0 +1,18 @@
+import torch
+import torch.nn as nn
+
+def rmsnorm(x: torch.Tensor, g: torch.Tensor, eps: float = 1e-5) -> torch.Tensor:
+    """
+    Apply RMSNorm to the input tensor.
+
+    Parameters:
+        x   : torch.Tensor of shape (batch_size, features)
+        g   : torch.Tensor of shape (features,) - gain parameter
+        eps : float - small constant for numerical stability
+
+    Returns:
+        torch.Tensor of same shape as x
+    """
+    R = torch.sqrt(torch.mean(x.float()**2,dim=-1,keepdim=True)+eps)
+    results = (x/R.to(x.dtype))*g
+    return results
